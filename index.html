@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171521">
+  <meta name="description" content="TARA — your personal assistant">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>TARA AI</title>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand"><div class="orb">T</div><div><h1>TARA</h1><p>Your personal AI space</p></div></div>
+      <select id="language" aria-label="Reply language"><option value="auto">Auto language</option><option value="ta">தமிழ்</option><option value="en">English</option><option value="mix">Tanglish</option></select>
+    </header>
+    <section class="welcome">
+      <span class="eyebrow">PERSONAL ASSISTANT</span>
+      <h2>Vanakkam. I'm TARA.</h2>
+      <p>உனக்கு என்ன உதவி வேண்டும்?</p>
+    </section>
+    <section id="chat" class="chat" aria-live="polite">
+      <article class="message tara"><b>TARA</b><p>Hi! Naan TARA. Message type pannalaam, illa mic use pannalaam.</p></article>
+    </section>
+    <form id="chatForm" class="composer">
+      <button id="mic" class="icon-btn" type="button" aria-label="Speak">🎙</button>
+      <input id="message" autocomplete="off" placeholder="Message TARA..." aria-label="Message TARA">
+      <button class="send" type="submit">Send</button>
+    </form>
+    <section class="reminders">
+      <div class="section-heading"><div><span class="eyebrow">STAY ON TRACK</span><h3>Reminders</h3></div></div>
+      <form id="reminderForm" class="reminder-form">
+        <input id="reminderText" placeholder="What should I remind you?" required>
+        <input id="reminderTime" type="datetime-local" required>
+        <button type="submit">Add</button>
+      </form>
+      <ul id="reminderList"></ul>
+    </section>
+    <footer>Starter edition · Your reminders stay on this device</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
